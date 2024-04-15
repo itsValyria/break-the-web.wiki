@@ -67,7 +67,7 @@ Gebruik semantische HTML-elementen voor navigatie, inhoud en formulieren, zodat 
 * Gebruik JavaScript voor het implementeren van dynamische elementen zoals modale vensters, dropdown-menu's en carrousels, maar zorg ervoor dat de basisfunctionaliteit van de website nog steeds werkt zonder JavaScript.
 
 ### Bronnen 
-[Wat is progressive enhancement?](https://accessify.cloud/nl/resources/blog/20230324-wat-is-progressive-enhancement-en-is-deze-theorie-nog-van-belang-in-2023/)
+- [Wat is progressive enhancement?](https://accessify.cloud/nl/resources/blog/20230324-wat-is-progressive-enhancement-en-is-deze-theorie-nog-van-belang-in-2023/)
 
 ## 7. Content/Ad blockers
  
