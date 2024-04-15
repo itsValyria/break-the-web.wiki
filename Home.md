@@ -1,8 +1,11 @@
 # 📅 15-04-2024 | Onderzoeken features
 
 ## 1. Performance test & Internet snelheid
+Een performance test zoals Lighthouse of PageSpeed Insights is eigenlijk zoals een snelheidsmeter voor websites. Het kijkt naar dingen zoals hoe snel je site laadt en hoe soepel het werkt. Het helpt developers om te testen of hun site snel genoeg is en of er dingen zijn die ze kunnen verbeteren voor een betere ✨ User Experience ✨!
 
 ### Metrics
+Een performance test zoals bijvoorbeeld Lighthouse kijkt naar de volgende metrics:
+
 1. **10% First Contentful Paint (FCP):** Geeft aan hoe snel gebruikers inhoud zien na het openen van de pagina.
 2. **10% Speed Index (SI):** Meet hoe snel de inhoud van een pagina zichtbaar wordt.
 3. **25% Largest Contentful Paint (LCP):** Meet de laadtijd van het grootste contentelement.
