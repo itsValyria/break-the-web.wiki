@@ -44,6 +44,7 @@ Als je dan de kleur die daar op staat weer uit zet, krijg je zwart, dit is de st
 
 ### Bronnen
 - [Web Aim Contrast Checker](https://webaim.org/resources/contrastchecker/)
+- [Color Vision Details](https://accessibility.psu.edu/color/colorvisiondetails/)
 
 ## Javascript
 
