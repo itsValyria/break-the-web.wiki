@@ -48,8 +48,17 @@ Als je dan de kleur die daar op staat weer uit zet, krijg je zwart, dit is de st
 
 ## Javascript
 
-### Lighthouse Test
+### Uizetten JavaScript
+
+Ik heb JavaScript uitgezet, en kwam de volgende problemen tegen:
+- De navigatie werkt helemaal niet meer, terwijl deze wel te zien is en cruciaal is.
+- Het knopje om van taal te wisselen werkt helemaal niet meer, terwijl deze wel te zien is
+- De plattegrond en virituele tour werken niet, maar dit geeft hij wel duidelijk aan. Wel lelijk.
+
+![image](https://github.com/itsValyria/break-the-web/assets/76444716/f27ebf79-b579-4526-be6d-26df8a162d09)
 
 ### Mogelijke manieren om dit op te lossen zijn:
 
-### Bronnen
+- Zorg dat als de JavaScript niet werkt de navigatie niet in een hamburger menu zit, maar teminste als lijst gedisplayed wordt. Nu kan je helemaal niet navigeren. Bijvoorbeeld door @supports?
+- Zorg dat als het knopje van de taal veranderen niet werkt, je hem ook niet ziet. Dit werkt alleen maar verwarrend. Bijv met een ```addEventListener 'DOMContentLoaded'``` ??
+
