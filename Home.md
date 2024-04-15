@@ -58,12 +58,12 @@ Zorg ervoor dat de HTML-structuur van je website solide is en alle essentiële i
 Gebruik semantische HTML-elementen voor navigatie, inhoud en formulieren, zodat de website toegankelijk is en goed werkt zonder opmaak.
 
 **CSS (Laag 2 - Visueel):**
-Verbeter de visuele presentatie van je website met CSS, maar zorg ervoor dat de inhoud nog steeds begrijpelijk en toegankelijk is zonder opmaak.
-Maak gebruik van CSS voor het stylen van tekst, lay-out, kleuren, en het toevoegen van visuele effecten zoals hover-states en animaties.
+* Verbeter de visuele presentatie van je website met CSS, maar zorg ervoor dat de inhoud nog steeds begrijpelijk en toegankelijk is zonder opmaak.
+* Maak gebruik van CSS voor het stylen van tekst, lay-out, kleuren, en dingen als hovers etc.
 
 **JavaScript (Laag 3 - Optionele enhancements - The fun stuff):**
-Voeg optioneel JavaScript toe om de gebruikerservaring te verbeteren en interactieve functies toe te voegen.
-Gebruik JavaScript voor het implementeren van dynamische elementen zoals modale vensters, dropdown-menu's en carrousels, maar zorg ervoor dat de basisfunctionaliteit van de website nog steeds werkt zonder JavaScript.
+* Voeg optioneel JavaScript toe om de gebruikerservaring te verbeteren en interactieve functies toe bouwen.
+* Gebruik JavaScript voor het implementeren van dynamische elementen zoals modale vensters, dropdown-menu's en carrousels, maar zorg ervoor dat de basisfunctionaliteit van de website nog steeds werkt zonder JavaScript.
 
 ### Bronnen 
 [Wat is progressive enhancement?](https://accessify.cloud/nl/resources/blog/20230324-wat-is-progressive-enhancement-en-is-deze-theorie-nog-van-belang-in-2023/)
