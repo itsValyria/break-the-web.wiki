@@ -12,6 +12,14 @@ Een performance test zoals bijvoorbeeld Lighthouse kijkt naar de volgende metric
 4. **25% Cumulative Layout Shift (CLS):** Evalueert de visuele stabiliteit van een pagina door onverwachte layoutverschuivingen te meten.
 5. **30% Total Blocking Time (TBT):** Meet de totale tijd dat de hoofdthread van de pagina geblokkeerd is voor input.
 
+### Hoe kan je elke metric verbeteren?
+
+1. **First Contentful Paint (FCP):** Zorg ervoor dat de belangrijkste delen van je pagina snel zichtbaar worden, zoals belangrijke tekst of afbeeldingen. Vermijd grote elementen die het laden vertragen.
+2. **Speed Index (SI):** Maak je pagina's lichter door afbeeldingen te optimaliseren (compressen) en onnodige scripts/code te verwijderen. Hoe sneller de pagina opbouwt, hoe beter! ✨
+3. **Largest Contentful Paint (LCP):** Optimaliseer de laadtijd van grote content, zoals afbeeldingen of video's. Comprimeer foto's!!
+4. **Total Blocking Time (TBT):** Voorkom dat je pagina vastloopt door zware functies. Optimaliseer je code!
+5. **Cumulative Layout Shift (CLS):** Houd je layout stable terwijl de pagina laadt. Voorkom dat elementen verschuiven terwijl de gebruiker ermee bezig is, zodat ze niet per ongeluk op de verkeerde knop drukken. Zo frustrerend!
+
 
 ## 2. Afbeeldingen
 
