@@ -2,6 +2,12 @@
 
 ## 1. Performance test & Internet snelheid
 
+### Metrics
+1. **10% First Contentful Paint (FCP):** Geeft aan hoe snel gebruikers inhoud zien na het openen van de pagina.
+2. **10% Speed Index (SI):** Meet hoe snel de inhoud van een pagina zichtbaar wordt.
+3. **25% Largest Contentful Paint (LCP):** Meet de laadtijd van het grootste contentelement.
+4. **25% Cumulative Layout Shift (CLS):** Evalueert de visuele stabiliteit van een pagina door onverwachte layoutverschuivingen te meten.
+5. **30% Total Blocking Time (TBT):** Meet de totale tijd dat de hoofdthread van de pagina geblokkeerd is voor input.
 
 
 ## 2. Afbeeldingen
