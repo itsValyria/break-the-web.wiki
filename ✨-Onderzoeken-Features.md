@@ -26,19 +26,121 @@ Een performance test zoals bijvoorbeeld Lighthouse kijkt naar de volgende metric
 
 ## 2. Afbeeldingen
 
-
+### Wat gebeurt er als afbeeldingen niet kunnen worden getoond?
+ 
+Als een afbeelding niet kan worden getoond, komt dat vaak doordat er een fout is in het path van de image. Dan komt er vaak een klein icoontje van een image file te staan, zoals hieronder.
+ 
+<img width="110" alt="Scherm­afbeelding 2024-04-17 om 11 58 43" src="[https://github.com/lisagjh/break-the-web/assets/131701505/032e0db1-14a7-431c-a8a1-dfaa3f6e8d67">](https://github.com/lisagjh/break-the-web/assets/131701505/032e0db1-14a7-431c-a8a1-dfaa3f6e8d67%22%3E)
+ 
+Als je de image een width en height heb gegeven, neemt het nog steeds die ruimte in, en heeft het ook dezelfde andere styling elementen, zoals de border enz. Ook voorkomt een vaste width en height een layout shift, wat ook weer voor problemen en verwarring kan zorgen.
+ 
+Als de image een alt heeft, dan komt die er te staan.
+ 
+<img width="111" alt="Scherm­afbeelding 2024-04-17 om 12 00 33" src="[https://github.com/lisagjh/break-the-web/assets/131701505/56014121-246a-4e23-8b88-58ff82424e3d">](https://github.com/lisagjh/break-the-web/assets/131701505/56014121-246a-4e23-8b88-58ff82424e3d%22%3E)
+ 
+Dit toont ook weer aan dat de alt van een img erg belangrijk is, en dat het belangrijk is dat er ook echt staat wat de image is.
+ 
+### Werkt de site verder nog?
+ 
+Ja, het kan alleen voor verwarring zorgen. Het werkt het beste wanneer een image en vaste height en width heeft om layout shifts te voorkomen, en een alt heeft zodat iemand nog steeds wat er zou moeten staan.
+ 
+ 
+### Hoe kan je dit testen?
+ 
+Dit kan je testen door een onjuist path voor een image in te voeren, en het effect te zien. Ik heb hier geen online tools voor kunnen vinden.
 
 ## 3. Custom fonts/icon fonts
 
+### Wat als custom fonts niet werken?
+Als custom fonts niet werken, word automatisch Times gebruikt, het automatische font van de meeste browsers.
 
+![image](https://github.com/itsValyria/break-the-web/assets/76444716/2d2978bb-7a31-40e5-8466-f00385b11a92)
+![image](https://github.com/itsValyria/break-the-web/assets/76444716/03dffe0c-4020-45d4-a027-5c6f7f71629e)
+ 
+Dit is een serif font, wat niet super fijn is om veel tekst te lezen op een scherm. Hiervoor kun je een fallback meegeven in css, vaak word hier arial, helvetica, sans-serif gebruikt. Dit is ook een font die automatisch in browsers zit ingebouwd, en kan dus altijd geladen worden.
+
+### Werkt de site verder nog?
+Ja. Het kan wel voor problemen zorgen wanneer de tekst in bijvoorbeeld de header specifiek gestyled is, waardoor bij het fallback of Times font de styling er niet goed uit zet, of bijvoorbeeld niet volledig in beeld is.
+
+### Hoe kan je dit testen?
+Je kan de link naar het stylesheet of document van het font verwijderen/aanpassen zodat het niet meer klopt, en zelf hier de impact van zien. Ik heb hier geen online tools voor kunnen vinden.
+Icon Fonts
+
+### Wat als icon fonts niet werken?
+Icon fonts worden door browsers gezien als tekst. Dit word opeghaald met een HTTP request, en wanneer dit niet lukt of erg traag gaat, resulteert dit in FOUC, flash of unstyled content. Hierdoor kunnen de icons geladen worden als een simpel vierkant, of soms als andere soorten tekens of symbolen. Het kan ook dat geladen word als een leeg vlak. Dit is verwarrend voor de gebruiker.
+Ook worden Icon Fonts over het algemeen als tekst gezien door browsers, waardoor het niet direct accessible is. Zo kan het zijn dat screen readers het icoon overslaan, of unpronouncable zeggen.
+Een beter alternatief zijn SVG icons, omdat svgs semantisch gezien wel afbeeldingen zijn.
+
+### Werkt de site verder nog?
+Ik heb voor de icon fonts een[ project van semester 1 ](https://lisagjh.github.io/the-client-website/)gebruikt waar ik veel icon fonts heb gebruikt, en dit goed kon onderzoeken.
+Ja maar nee. De site heeft nog zijn functionaliteit. maar het kan dingen erg onduidelijk maken. Zo is er op bovenstaande site een pijltje te zien wat aanduid dat de navigatie uit en in te klappen is. zonder die pijl, is dit niet te zien, en kan dit zorgen voor verwarring.
+
+### Hoe kan je dit testen?
+Je kan de link naar het stylesheet of document van het font verwijderen/aanpassen zodat het niet meer klopt, en zelf hier de impact van zien. Ik heb hier geen online tools voor kunnen vinden.
+
+### Bronnen
+- [van alles over icon fonts en alternatieven](https://www.irigoyen.dev/blog/2021/02/17/stop-using-icon-fonts/#flash-of-unstyled-content-(fouc))
 
 ## 4. Kleur & kleurenblindheid
 
-
+Kleurenblindheid is het niet kunnen waarnemen van kleuren zoals ze in werkelijkheid zijn. Er zijn verschillende vormen van kleurenblindheid.
+ 
+* Volledige kleurenblindheid: zwart, wit en grijs waarneming
+* Rood-groenkleurenzienstoornis: meest voorkomend, moeite hebben met het onderscheiden van de kleuren rood en groen (door deuteranomalie of deuteranopie)
+* Kleurcontrast: het verschil in de ene kleur met de ander
+ 
+### Mogelijke problemen & oplossingen
+ 
+Bij onvoldoende contrast in kleur van een tekst en zijn achtergrond, kunnen zich de volgende problemen voordoen:
+ 
+* De tekst is door de gebruiker moeilijk te lezen
+* Items binnen een website die naast elkaar staan zijn niet goed te onderscheiden van elkaar
+* Rode of groene warning messages kunnen door kleurenblinden niet goed begrepen worden
+* Text overlays op images of videos kunnen moeilijk leesbaar zijn
+* Links niet kunnen detecteren binnen een lap tekst door onvoldoende contrast
+ 
+Je kan voor een betere toegankelijkheid zorgen door rekening te houden met het volgende:
+* kleuren met een betere kleurcontrast gebruiken
+* Labels en symbolen gebruiken voor een betere toegankelijkheid
+* Patronen en textures gebruiken in grafieken voor een duidelijke onderscheiding
+* Bepaalde kleuren combinaties vermijden
+* De opaciteit van de achtergrond verminderen bij een text overlay
+* Links een aparte styling geven
+ 
+### Hoe kun je je website laten testen op deze feature?
+ 
+* WCAG: the web content accessibility guideline volgens als referentie voor een betere toegankelijkheid. Het WCAG heeft 3 niveaus van toegankelijkheid A, AA en AAA, probeer zoveel mogelijk te streven naar level AA.
+* Lighthouse accessibility test: een algemene test op toegankelijkheid op een website, waarmee dus o.a. ook op kleurcontrast wordt getest.
+* Color contrast accessibility validator: een tool waarmee je kunt testen of het kleurcontrast binnen je website voldoende is volgens de WCAG guideline.
+* Colorblindly Chrome extension: een extensie voor het nabootsen van een website dat wordt waargenomen door een kleurenblinde.
+ 
+### Bronnen
+ 
+- [understanding colorblindness](https://www.a11yproject.com/posts/understanding-colourblindness/)
+- [what is color contrast?](https://www.a11yproject.com/posts/what-is-color-contrast/)
+- [WCAG contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
 ## 5. Muis/Trackpad
 
-
+De gemiddelde gebruiker gebruikt een muis of een trackpad tijdens het surfen op de browser. Maar wat als je vanwege omstandigheden, bijv. een motorische beperking geen fijne motoriek hebt en dus geen muis of trackpad kunt bedienen? Hier is een oplossing voor: het gebruik van een keyboard. Meestal wordt de tab-toets gebruikt voor het navigeren door interactieve elementen binnen een website.
+ 
+### Mogelijke problemen
+ 
+Gebruikers met een keyboard-only kunnen vaak niet goed door een website navigeren omdat ze de volgende problemen tegen komen:
+ 
+* Geen duidelijke focus op interactieve elementen
+* Verwarring door focus op elementen die niet interactief zijn
+* Onlogische volgorde tijdens het tabben
+* Keyboard focus dat ergens vast blijft hangen in de content, eg. de menu.
+ 
+### Hoe kun je je website laten testen op deze feature?
+ 
+* De handmatige keyboard test: zelf met de tab-toets door je website heen tabben om te kijken of deze goed te navigeren is. Hierbij kun je letten op de DOM-order en keyboard focus op interactieve elementen
+* Het begint eigenlijk al met je HTML, namelijk de juiste html semantiek gebruiken voor interactieve elementen. Met CSS interactieve elementen een andere styling geven.
+ 
+### Bronnen
+- [keyboard techniques](https://webaim.org/techniques/keyboard/)
+- [keyboard accessibility fundamentals](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
 
 ## 6. JavaScript
 
